@@ -55,4 +55,4 @@ Dette er et verktøy for strukturert sikkerhetsarbeid og er ment å være nyttig
 - https://github.com/MHaggis/Security-Detections-MCP
 - https://artificialanalysis.ai
 
-Installer via Agent Package Manager fra repo-roten: apm install .
+Installer via Agent Package Manager fra GitHub-repoet: apm install https://github.com/msandbu/Lynskarp2026.git
