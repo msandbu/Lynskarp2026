@@ -47,6 +47,12 @@ Repoet er designet for å støtte operative sikkerhetsaktiviteter med fokus på:
 
 Dette er et verktøy for strukturert sikkerhetsarbeid og er ment å være nyttig i analyser hvor presisjon, sammenligning og datagrunnlag er avgjørende.
 
+## Installasjon via Agent Package Manager
+
+```bash
+apm install https://github.com/msandbu/Lynskarp2026.git
+```
+
 ## Referanser
 
 - https://github.com/markolauren/ResponseMCP
@@ -54,5 +60,3 @@ Dette er et verktøy for strukturert sikkerhetsarbeid og er ment å være nyttig
 - https://github.com/SCStelz/security-investigator
 - https://github.com/MHaggis/Security-Detections-MCP
 - https://artificialanalysis.ai
-
-Installer via Agent Package Manager fra GitHub-repoet: apm install https://github.com/msandbu/Lynskarp2026.git
